@@ -1,0 +1,32 @@
+{
+  "agent_name": "Support Orchestrator",
+  "agent_id": "699c10827f7b28da0b8f81e7",
+  "description": "Coordinates incoming customer queries \u2014 routes answerable questions to the KB agent and escalation-worthy issues to the ticketing agent, then aggregates the final response",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_type": "string",
+    "answer": "string",
+    "source": "string",
+    "ticket_id": "string",
+    "priority": "string",
+    "resolved": "boolean"
+  },
+  "example_response": {
+    "response_type": "Type of response",
+    "answer": "The final response to deliver to the customer",
+    "source": "Source of the answer (knowledge base topic or ticket system)",
+    "ticket_id": "HubSpot ticket ID if a ticket was created, empty string otherwise",
+    "priority": "Ticket priority if applicable, empty string otherwise",
+    "resolved": false
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

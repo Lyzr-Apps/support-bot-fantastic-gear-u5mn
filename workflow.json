@@ -1,0 +1,46 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Customer Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Support Orchestrator",
+        "nodeCategory": "agent",
+        "agent_id": "699c10827f7b28da0b8f81e7"
+      },
+      {
+        "id": "kb_agent",
+        "type": "Agent",
+        "label": "Knowledge Base Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699c105d7f7b28da0b8f81d3"
+      },
+      {
+        "id": "ticket_agent",
+        "type": "Agent",
+        "label": "Ticket Creation Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699c106d7f7b28da0b8f81db"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Customer Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "kb_agent" },
+      { "source": "manager_agent", "target": "ticket_agent" },
+      { "source": "kb_agent", "target": "output_node" },
+      { "source": "ticket_agent", "target": "output_node" }
+    ]
+  }
+}

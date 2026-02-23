@@ -1,0 +1,26 @@
+{
+  "manager_agent_id": "699c10827f7b28da0b8f81e7",
+  "kb_agent_id": "699c105d7f7b28da0b8f81d3",
+  "ticket_agent_id": "699c106d7f7b28da0b8f81db",
+  "rag_id": "699c1043b45a5c2df18cc96b",
+  "agents": {
+    "support_orchestrator": {
+      "id": "699c10827f7b28da0b8f81e7",
+      "name": "Support Orchestrator",
+      "type": "manager"
+    },
+    "kb_agent": {
+      "id": "699c105d7f7b28da0b8f81d3",
+      "name": "Knowledge Base Agent",
+      "type": "sub-agent",
+      "has_kb": true,
+      "rag_id": "699c1043b45a5c2df18cc96b"
+    },
+    "ticket_agent": {
+      "id": "699c106d7f7b28da0b8f81db",
+      "name": "Ticket Creation Agent",
+      "type": "sub-agent",
+      "has_tool": "hubspot"
+    }
+  }
+}
